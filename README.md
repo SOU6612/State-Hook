@@ -1,4 +1,4 @@
-In this project, let's build a **Unlock/Lock App** by applying the concepts we have learned till now.
+In this project, let's build a **Unlock/Lock App** by applying the concept of State Hook
 
 ### Refer to the image below:
 
@@ -8,16 +8,6 @@ In this project, let's build a **Unlock/Lock App** by applying the concepts we h
 </div>
 <br/>
 
-### Design Files
-
-<details>
-<summary>Click to view</summary>
-
-- [Extra Small (Size < 576px) and Small (Size >= 576px)](https://assets.ccbp.in/frontend/content/react-js-hooks/lock-unlock-sm-output.png)
-- [Medium (Size >= 768px), Large (Size >= 992px) and Extra Large (Size >= 1200px) - Locked](https://assets.ccbp.in/frontend/content/react-js-hooks/lock-unlock-locked-lg-output.png)
-- [Medium (Size >= 768px), Large (Size >= 992px) and Extra Large (Size >= 1200px) - Unlocked](https://assets.ccbp.in/frontend/content/react-js-hooks/lock-unlock-unlocked-lg-output.png)
-
-</details>
 
 ### Set Up Instructions
 
@@ -31,10 +21,10 @@ In this project, let's build a **Unlock/Lock App** by applying the concepts we h
 ### Completion Instructions
 
 <details>
-<summary>Functionality to be added</summary>
+<summary>Functionality added</summary>
 <br/>
 
-The app must have the following functionalities
+The app contains the following functionalities
 
 - When the app is opened,
   - The given lock image should be displayed
@@ -55,24 +45,10 @@ The app must have the following functionalities
 <summary>Implementation Files</summary>
 <br/>
 
-Use these files to complete the implementation:
+Files used for implementation:
 
 - `src/components/Unlock/index.js`
 - `src/components/Unlock/styledComponents.js`
-</details>
-
-### Important Note
-
-<details>
-<summary>Click to view</summary>
-
-<br/>
-
-**The following instructions are required for the tests to pass**
-
-- **Styled Components** should be used for styling purposes
-- **Roboto** should be applied as `font-family` for **Your Device is Locked** paragraph
-
 </details>
 
 ### Resources
@@ -105,10 +81,3 @@ Use these files to complete the implementation:
 - Roboto
 
 </details>
-
-> ### _Things to Keep in Mind_
->
-> - All components you implement should go in the `src/components` directory.
-> - Don't change the component folder names as those are the files being imported into the tests.
-> - **Do not remove the pre-filled code**
-> - Want to quickly review some of the concepts you’ve been learning? Take a look at the Cheat Sheets.
